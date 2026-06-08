@@ -1,0 +1,10 @@
+# ReaTrack MVP — Залежності для pose_analyzer.py (AI-модуль)
+# Встановлення: pip install -r requirements_pose.txt
+
+# ── Pose Estimation ──────────────────────────────────────────────────────────
+mediapipe>=0.10.0           # MediaPipe Pose Landmarker
+opencv-python-headless>=4.8.0  # headless = без GUI (для сервера/CI)
+numpy>=1.24.0               # числові операції
+
+# ── Тести ────────────────────────────────────────────────────────────────────
+pytest>=7.0.0

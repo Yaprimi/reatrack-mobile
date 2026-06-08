@@ -1,0 +1,37 @@
+{
+  "_comment": "ReaTrack — конфігурація еталонних кутів для реабілітаційних вправ",
+  "_usage": "python pose_analyzer.py --image frame.jpg --config rehab_config.json",
+
+  "exercises": {
+    "bicep_curl": {
+      "joint": "left_elbow",
+      "reference": 45,
+      "tolerance": 10,
+      "description": "Згинання руки — лікоть у верхній точці"
+    },
+    "squat_bottom": {
+      "joint": "left_knee",
+      "reference": 90,
+      "tolerance": 10,
+      "description": "Присідання — коліно в нижній точці"
+    },
+    "leg_extension": {
+      "joint": "left_knee",
+      "reference": 160,
+      "tolerance": 10,
+      "description": "Розгинання ноги — майже пряма"
+    },
+    "hip_hinge": {
+      "joint": "left_hip",
+      "reference": 45,
+      "tolerance": 10,
+      "description": "Нахил тазу"
+    }
+  },
+
+  "_single_run_example": {
+    "joint": "left_elbow",
+    "reference": 160,
+    "tolerance": 10
+  }
+}
